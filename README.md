@@ -3,7 +3,6 @@
 Studying finance + data science at UIUC. Founder of Quant Labs LLC. Working toward quant trading and research.
 
 - 🌐 **Website:** [pranavg237.github.io](https://pranavg237.github.io)
-- 💼 **LinkedIn:** [linkedin.com/in/pranav-gillella-a953ba435](https://www.linkedin.com/in/pranav-gillella-a953ba435)
 - 📄 **Résumé:** [pranavg237.github.io/resume](https://pranavg237.github.io/resume)
 
 ### Building
